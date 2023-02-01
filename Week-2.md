@@ -11,9 +11,10 @@
 ### Setting an IP on a router interface
 Below are useful commands for setting an IP address on a multilayer switch that will serve as a router:
 ```
-(config)ip routing (turns on routing on multilayer switches)
-(config)interface vlan 100 (brings you into vlan interface config mode)
-(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+(config)# ip routing (turns on routing on multilayer switches)
+(config)# interface vlan 100 (brings you into vlan interface config mode)
+(config-if)# ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+(config-if)# no shutdown (enable the interface. NOTE: This may only be necessary for VLAN 1)
 ```
 ## Creating VLANs on a switch
 1. Before configuring any interfaces, it's good practice to give names to the VLANs in use.
