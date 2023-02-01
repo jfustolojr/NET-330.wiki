@@ -35,7 +35,14 @@ The source MAC address changes to match the outgoing interface of the router so 
 ## Packet Tracer
 The following scenario outlines a DHCP lab using VLANs built in previous labs. This section describes the DHCP creation process.
 
+### DHCP Initial Config
 To create a DHCP server, drag a new simple server to the scenario, name it, give it an IP address, and create/connect it to the default VLAN 1 (this will be our MGMT VLAN). See [Week 2](https://github.com/jfustolojr/NET-330/wiki/Week-2) for a reminder on creating VLANs and setting them to an interface.
 
 In the server, under the "Services" tab, create new IP pools based on each VLANs requirements. Also, change the last octet of the default "Server Pool" to 100 (for the MGMT network). Once complete, a workstation connected directly to the switch should be able to request an IP address. The below image shows the full schemes I created. 
 ![image](https://user-images.githubusercontent.com/59927884/216134919-3b824638-dcc5-421e-a62d-a4f5a2b9ef92.png)
+
+### DHCP Relay
+DHCP Relay, in Packet Tracer, is called DHCP Helper. We will configure this for each VLAN. On the layer 3 device, enter the VLAN interface (i.e. ```interface vlan 100```) and enable DHCP Helper with:
+```
+Switch(config-if)# ip helper-address <DHCP_IP>
+```
