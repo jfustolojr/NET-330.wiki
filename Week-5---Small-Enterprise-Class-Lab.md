@@ -20,7 +20,7 @@ switchport trunk encapsulation dot1q
 switchport mode trunk
 ```
 
-Ask in class about how to configure Data Center and why trunk isn't required, I couldn't get the router
+If using the default VLAN (VLAN 1) for a network, remember to enter ```no shutdown``` on the VLAN 1 interface to allow communication.
 
 
 
