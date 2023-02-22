@@ -48,6 +48,6 @@ Another way to write subnet masks, still included with Cisco.
 
 Essentially the reverse of common subnet masks, switching all the 1s and 0s.
 
-* The typical /24 address becomes 00000000.00000000.00000000.11111111 aka 0.0.0.255
-* A /30 (255.255.255.252) is now 0.0.0.3
+* The typical ```/24``` address becomes ```00000000.00000000.00000000.11111111``` aka ```0.0.0.255```
+* A ```/30 (255.255.255.252)``` is now ```0.0.0.3```
 * Easier to remember by subtracting each octet in the default subnet mask by 255
