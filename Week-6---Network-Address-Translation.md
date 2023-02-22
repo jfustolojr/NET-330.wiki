@@ -56,7 +56,7 @@ Router(config-if)# ip nat inside
     * PAT
       ```
       Router(config)# ip nat pool <pool_name> <pool_start> <pool_end> netmask <standard_netmask>
-      Router(config)# access-list <al_number> permit <private_network_address> <wildcard_netmask>
+      Router(config)# access-list <al_number> permit <private_network_address> <wildcard_netmask> ----- Enter this line for each network that should have access to PAT.
       Router(config)# ip nat inside source list <al_number> pool <pool_name> overload
       ```
       * To verify PAT, run:
