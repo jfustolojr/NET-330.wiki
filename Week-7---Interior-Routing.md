@@ -8,8 +8,7 @@ Path information is stored within the Routing Information Base (RIB). Is built b
 * OSPF Link State Database
 * Connected Routes - Directly connected networks
 * Static Routes - Manually defined networks reachable via an interface*
-
-*Does not scale well
+  * Does not scale well
 
 Interfaces where packets are sent out are stored in the Forwarding Information Base (FIB). Typically handled in hardware and do not need configuration.
 
