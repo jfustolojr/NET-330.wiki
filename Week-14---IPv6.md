@@ -7,6 +7,7 @@ There is also a push for more features.
 IPv5 was called "ST" and was developed specifically for streaming services.
 
 IP is a bottleneck of protocol suites
+
 ![image](https://user-images.githubusercontent.com/59927884/233153141-3b50e6c7-4481-4452-b95d-3d2f97557ac8.png)
 
 ## IPv4 vs IPv6
@@ -34,3 +35,5 @@ Some methods for reducing size are used:
 
 ### Subnetting
 ![image](https://user-images.githubusercontent.com/59927884/233156594-92e46fce-2dbb-4a86-8cff-eda50c7c8cdc.png)
+
+While not necessary, DHCP servers are used for two reasons: DNS and to keep record of which computers are assigned to an address.
