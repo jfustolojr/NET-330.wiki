@@ -35,7 +35,7 @@ Layer 7 services are commonly all tied together. One device may act as a firewal
 
 SLB also offers health checks to ensure server/service availability. This can take a variety of forms, from pings, to UDP/TCP connections, to service-specific requests.
 
-### SLB and TLS/SSL
+## SLB and TLS/SSL
 Many load balancers offer SSL/TLS "offload." The Load Balancer handles cryptographic functions and then communicates to backend servers without encryption. Why?
 * TLS/SSL can be processor intensive
 * Allows servers to focus on primary service
