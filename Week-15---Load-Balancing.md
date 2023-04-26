@@ -25,3 +25,22 @@ Layer 3 SLB operates using IP addresses. Commonly, multiple IP addresses are giv
 * Called "DNS RoundRobin"
 
 Layer 4 SLB operates using TCP/UDP ports and usually uses dedicated load-balancer system(s). These systems have virtual IPs and ports that a client can use to access the service. The load-balancer then handles which server receives the client data. This models a "frontend" "backend" topology.
+
+Layer 7 SLB performs Full-Packet inspection. This can be useful in any number of situations:
+  * Decisions based on URL
+  * Decisions based on packet headers
+  * Decisions based on content types 
+
+Layer 7 services are commonly all tied together. One device may act as a firewall, intrusion detection/prevention device, and load-balancer.
+
+SLB also offers health checks to ensure server/service availability. This can take a variety of forms, from pings, to UDP/TCP connections, to service-specific requests.
+
+### SLB and TLS/SSL
+Many load balancers offer SSL/TLS "offload." The Load Balancer handles cryptographic functions and then communicates to backend servers without encryption. Why?
+* TLS/SSL can be processor intensive
+* Allows servers to focus on primary service
+* Backend servers can remain in a segmented network where traffic will not be observed, while LB remains in DMZ
+* Certificate management only needs to be configured for the LB
+* Encryption is dropped at LB, which also acts as Layer 7 full packet inspector, so malicious web activity can still be monitored.
+
+Uses ASIX chipsets to manage.
